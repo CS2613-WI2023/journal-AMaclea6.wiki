@@ -1,1 +1,9 @@
-#Welcome to the journal-AMaclea6 wiki!
+### Welcome to Allister MacLeans journal wiki!
+
+# Python
+
+# JavaScript
+
+# Racket
+
+# Matlab/Octave
