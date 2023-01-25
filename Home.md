@@ -2,7 +2,7 @@
 
 # [Python](https://github.com/CS2613-WI2023/journal-AMaclea6/wiki/Python)
 
-# JavaScript
+# [JavaScript](https://github.com/CS2613-WI2023/journal-AMaclea6/wiki/JavaScript)
 
 # Racket
 
