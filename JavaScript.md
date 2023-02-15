@@ -35,6 +35,11 @@ A JavaScript name must begin with:
 - A letter (A-Z or a-z)
 - A dollar sign ($)
 - An underscore (_)
+
+JavaScript uses camel case
+```
+camelCase
+```
 ## **Data Structures and Libraries**
 
 ## **Supported Paradigms**
