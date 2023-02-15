@@ -40,5 +40,6 @@ JavaScript uses camelCase
 ## **Data Structures and Libraries**
 
 ## **Supported Paradigms**
+JavaScript supports Object Oriented Programming, Function Programming, and Procedural Programming.
 
 ## **Under the Hood**
