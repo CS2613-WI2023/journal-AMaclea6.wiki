@@ -10,15 +10,15 @@ var name
 const KEY
 ```
 ##### Operators
-JavaScript uses all the main arithmetic operators that you would expect
-```
-+ - * / % ==
-```
 JavaScript uses the "=" to assign values to variables
 ```
 let x = 6
 var name = "Allister"
 const KEY = 8888
+```
+JavaScript uses all the main arithmetic operators that you would expect
+```
++ - * / % ==
 ```
 
 ##### Comments
