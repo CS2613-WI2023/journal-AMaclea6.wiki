@@ -36,10 +36,7 @@ A JavaScript name must begin with:
 - A dollar sign ($)
 - An underscore (_)
 
-JavaScript uses camel case
-```
-camelCase
-```
+JavaScript uses camelCase
 ## **Data Structures and Libraries**
 
 ## **Supported Paradigms**
