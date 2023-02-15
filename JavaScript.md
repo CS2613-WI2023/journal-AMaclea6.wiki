@@ -22,7 +22,13 @@ const KEY = 8888
 ```
 
 ##### Comments
-Comments are used
+Comments are used the same way as Java
+```
+//this is a comment
+/*
+this is also a comment
+*/
+```
 ## **Data Structures and Libraries**
 
 ## **Supported Paradigms**
