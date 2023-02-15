@@ -29,6 +29,12 @@ Comments are used the same way as Java
 this is also a comment
 */
 ```
+
+##### Naming Conventions
+A JavaScript name must begin with: 
+- A letter (A-Z or a-z)
+- A dollar sign ($)
+- An underscore (_)
 ## **Data Structures and Libraries**
 
 ## **Supported Paradigms**
