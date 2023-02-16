@@ -47,5 +47,33 @@ JavaScript uses camelCase
 JavaScript supports Object Oriented Programming, Function Programming, and Procedural Programming.
 
 ##### Object Oriented Programming
+Classes are very similar to how they are implemented in Java.
+```
+class Vehicle {
+      constructor(name, maker, engine) {
+        this.name = name;
+        this.maker =  maker;
+        this.engine = engine;
+      }
+}
+```
+Adding functions to a class is also very similar to Java.
+```
+class Vehicle {
+      constructor(name, maker, engine) {
+        this.name = name;
+        this.maker =  maker;
+        this.engine = engine;
+      }
+      getDetails(){
+          return (`The name of the bike is ${this.name}.`)
+      }
+}
+```
+Objects can be instantiated similarly.
+```
+let bike1 = new Vehicle('Hayabusa', 'Suzuki', '1340cc');
+```
+
 
 ## **Under the Hood**
