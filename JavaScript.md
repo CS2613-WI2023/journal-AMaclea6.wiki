@@ -27,6 +27,7 @@ JavaScript uses all the main arithmetic operators that you would expect
 Comments are used the same way as Java
 ```
 //this is a comment
+
 /*
 this 
 is a
@@ -37,6 +38,9 @@ comment
 
 ##### Naming Conventions
 JavaScript uses camelCase
+
+![](https://maximus136.gallerycdn.vsassets.io/extensions/maximus136/change-string-case/1.1.2/1571421328667/Microsoft.VisualStudio.Services.Icons.Default)
+
 A JavaScript name must begin with: 
 - A letter (A-Z or a-z)
 - A dollar sign ($)
@@ -50,6 +54,7 @@ JavaScript has the following conditionals:
 - switch
 
 Syntax
+
 _if-else_
 ```
 if(condition){
