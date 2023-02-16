@@ -164,7 +164,7 @@ const arr = ["Hello", Car1, 2, arr2]
 ```
 Arrays have a large list of built in properties and functions. Find a full list [here](https://www.w3schools.com/js/js_array_methods.asp).
 ##### Dictionarys
-Dictionarys are an object that work with key-value pairs. It is also referred to as a map or hash-table.
+Dictionarys are an object that work with key-value pairs. It is also referred to as a map or hash-table. They are useful when storing related data.
 
 One distinct feature of dictionarys is that you cannot have two duplicate keys.
 
@@ -182,9 +182,14 @@ Dictionary values can be accessed by using the key.
 ```
 let name = dict["Son"] // this is "Bart"
 ```
+A full list of built in methods for dictionaries can be found [here](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
+### Libraries
+JavaScript has a lengthy [list](https://en.wikipedia.org/wiki/List_of_JavaScript_libraries) of libraries.
 
+These range from GUI, to web applications, to unit testing.
 
+For this class we focuses on using [node](https://nodejs.org/en/).
 
 ## **Supported Paradigms**
 JavaScript supports Object Oriented Programming, Functional Programming, and Procedural Programming.
