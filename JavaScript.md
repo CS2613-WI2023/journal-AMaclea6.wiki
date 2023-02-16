@@ -1,7 +1,7 @@
 
 ## **Syntax and Semantics**
 Stylistically JavaScript is very similar to Java.
-##### Variables
+### Variables
 Variables are declared with "let", "var", and "const" keywords
 
 ```
@@ -11,7 +11,7 @@ const KEY
 ```
 All three keywords have different uses depending on the situation.
 ![](https://i.redd.it/w68utflmn1v71.png)
-##### Operators
+### Operators
 JavaScript uses the "=" to assign values to variables
 ```
 let x = 6
@@ -23,7 +23,7 @@ JavaScript uses all the main arithmetic operators that you would expect
 + - * / % ==
 ```
 
-##### Comments
+### Comments
 Comments are used the same way as Java
 ```
 //this is a comment
@@ -36,7 +36,7 @@ comment
 */
 ```
 
-##### Naming Conventions
+### Naming Conventions
 JavaScript uses camelCase
 
 ![](https://maximus136.gallerycdn.vsassets.io/extensions/maximus136/change-string-case/1.1.2/1571421328667/Microsoft.VisualStudio.Services.Icons.Default)
@@ -46,14 +46,17 @@ A JavaScript name must begin with:
 - A dollar sign ($)
 - An underscore (_)
 
-##### Conditionals and loops
+### Conditionals and loops
+
+##### Conditionals
+
 JavaScript has the following conditionals: 
 - if
 - else
 - else if
 - switch
 
-Syntax
+##### Conditional Syntax
 
 _if-else_
 ```
@@ -83,12 +86,112 @@ switch(expression) {
     //otherwise do this
 } 
 ```
+##### Loops
+JavaScript has the following loops:
+- for
+- for/in
+- for/of
+- while
+- do/while
+
+##### Loop Syntax
+
+_for_
+```
+for(let i = 0; i < n.length; i++){
+//do something
+}
+```
+_for/in_
+```
+for(proprety in object){
+//do something
+}
+```
+_for/of_
+```
+for(value of array){
+//do something
+}
+```
+_while_
+```
+while(condition){
+//do something
+}
+```
+_do/while_
+```
+do{
+//do something
+}
+while(condition)
+```
+
 ## **Data Structures and Libraries**
 
-## **Supported Paradigms**
-JavaScript supports Object Oriented Programming, Function Programming, and Procedural Programming.
+### Data Structures
+JavaScript supports a number of data structures.
 
-##### Object Oriented Programming
+The most common ones you'll see are:
+- arrays
+- dictionarys
+- stacks
+- queues
+- linked lists
+- trees
+- graphs
+
+However, I will only focus on the two most commonly used in this class.
+
+##### Arrays
+Arrays are a collection of items stored in contiguous memory.
+
+Arrays can be declared like this:
+```
+const arr = [1,2,3,4,5]
+```
+
+You can directly access elements in an array by its index (starting at 0).
+```
+let num = arr[3] //this is '4' stored in the array above
+```
+
+Arrays in JavaScript aren't bound by type. You can store many different types of data, including other arrays.
+
+```
+const arr = ["Hello", Car1, 2, arr2]
+```
+Arrays have a large list of built in properties and functions. Find a full list [here](https://www.w3schools.com/js/js_array_methods.asp).
+##### Dictionarys
+Dictionarys are an object that work with key-value pairs. It is also referred to as a map or hash-table.
+
+One distinct feature of dictionarys is that you cannot have two duplicate keys.
+
+Dictionarys can be declared like this:
+```
+const dict = {
+     "Father" : "Homer",
+     "Mother" : "Marge",
+     "Son" : "Bart",
+     "Daughter" : "Lisa",
+     "Daughter2" : "Maggie"}
+```
+
+Dictionary values can be accessed by using the key.
+```
+let name = dict["Son"] // this is "Bart"
+```
+
+
+
+
+## **Supported Paradigms**
+JavaScript supports Object Oriented Programming, Functional Programming, and Procedural Programming.
+Since this class mostly focuses on Object Oriented Programming, this is what I will focus on as well.
+
+### Object Oriented Programming
+##### Classes
 Classes are very similar to how they are implemented in Java.
 ```
 class Vehicle {
@@ -99,7 +202,12 @@ class Vehicle {
       }
 }
 ```
-Adding functions to a class is also very similar to Java.
+
+Objects can be instantiated similarly.
+```
+let bike1 = new Vehicle('Hayabusa', 'Suzuki', '1340cc');
+```
+Adding methods to a class is also very similar to Java.
 ```
 class Vehicle {
       constructor(name, maker, engine) {
@@ -112,12 +220,63 @@ class Vehicle {
       }
 }
 ```
-Objects can be instantiated similarly.
+To call a method we use the dot "." operator.
 ```
-let bike1 = new Vehicle('Hayabusa', 'Suzuki', '1340cc');
+let car = new Vehicle("Civic", "Honda", "V12")
+console.log(car.getDetails())
 ```
 
+##### Encapsulation
+While there are no access modifiers in JavaScript, we can still restrict the scope of variables in a class.
 
+```
+class person {
+        constructor(fname,lname){
+             let firstname = fname;
+             let lastname = lname;
+        }
+        let getDetails_noaccess = function(){
+            return (`First name is: ${firstname} Last 
+                name is: ${lastname}`);
+        }
+      
+        this.getDetails_access = function(){
+            return (`First name is: ${firstname}, Last 
+                name is: ${lastname}`);
+        }
+}
+    let person1 = new person('Mukul','Latiyan');
+    console.log(person1.firstname);
+    console.log(person1.getDetails_noaccess);
+    console.log(person1.getDetails_access());
+```
+
+##### Inheritance
+Inheritance is implemented using the key words _extends_ and _super_
+
+```
+class person{
+        constructor(name){
+            this.name = name;
+        }
+        // method to return the string
+        toString(){
+            return (`Name of person: ${this.name}`);
+        }
+}
+class student extends person{
+        constructor(name,id){
+            // super keyword for calling the above 
+            // class constructor
+            super(name);
+            this.id = id;
+        }
+        toString(){
+            return (`${super.toString()},
+            Student ID: ${this.id}`);
+        }
+}
+```
 ## **Under the Hood**
 
 ***
