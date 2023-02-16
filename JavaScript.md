@@ -9,6 +9,7 @@ let x
 var name
 const KEY
 ```
+All three keywords have different uses depending on the situation.
 ![](https://i.redd.it/w68utflmn1v71.png)
 ##### Operators
 JavaScript uses the "=" to assign values to variables
@@ -35,12 +36,48 @@ comment
 ```
 
 ##### Naming Conventions
+JavaScript uses camelCase
 A JavaScript name must begin with: 
 - A letter (A-Z or a-z)
 - A dollar sign ($)
 - An underscore (_)
 
-JavaScript uses camelCase
+##### Conditionals and loops
+JavaScript has the following conditionals: 
+- if
+- else
+- else if
+- switch
+
+Syntax
+_if-else_
+```
+if(condition){
+//do something
+}
+
+if(condition){
+//do something
+} else if(condition){
+//do something else
+} else{
+//otherwise do this
+}
+
+```
+_switch_
+```
+switch(expression) {
+  case a:
+    //do this
+    break;
+  case b:
+    //do that
+    break;
+  default:
+    //otherwise do this
+} 
+```
 ## **Data Structures and Libraries**
 
 ## **Supported Paradigms**
