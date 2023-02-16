@@ -119,3 +119,9 @@ let bike1 = new Vehicle('Hayabusa', 'Suzuki', '1340cc');
 
 
 ## **Under the Hood**
+
+***
+
+## **References**
+[Geeks for Geeks](https://www.geeksforgeeks.org/javascript/)
+[W3 Schools](https://www.w3schools.com/js/)
