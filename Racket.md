@@ -5,6 +5,14 @@
 ### Operators
 
 ### Comments
+Comments in Racket are done a couple ways. 
+```
+;this is a single line comment
+#;this will comment out an entire definition
+#|
+this is a multi line comment
+|#
+```
 
 
 ### Naming Conventions
