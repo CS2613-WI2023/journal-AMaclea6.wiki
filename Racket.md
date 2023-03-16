@@ -136,17 +136,19 @@ In this class we mainly focused on [slideshow](https://docs.racket-lang.org/slid
 
 
 ## **Supported Paradigms**
-Racket is a multi paradigm language, however in this class we only focused on functional programming.
-
-##### Functional Programming
+Racket is a multi paradigm language, however in this class we only focused on functional programming, with a big focus on recursion.
 
 ## **Under the Hood**
 
 ##### Memory Management
+Racket does support memory management, but this is not something that was focused on in this course.
 
+More information can be found [here](https://docs.racket-lang.org/reference/memory.html).
 
 ##### Scripting
+Racket can be used for scripting, it looks like it lends itself quite well to the Unix shell.
 
+More information can be found [here](https://docs.racket-lang.org/guide/scripts.html).
 
 ##### Compilation
 
