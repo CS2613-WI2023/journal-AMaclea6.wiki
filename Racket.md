@@ -157,7 +157,7 @@ This is above my current understanding of compilers, but more information can be
 
 
 ### Summary
-In summary, I think Racket is a very interesting language. While it certainly has its uses, it is not something I would use for any kind of large-scale project. I see it as more of a hobby language than anything else. I would not recommend this language to beginner/intermediate programmers because stylistically and functionally, it is frustratingly very different than most common languages out there.
+In summary, I think Racket is a very interesting language. While it certainly has its uses, it is not something I would use for any kind of large-scale project. I see it as more of a hobby language than anything else. I would not recommend this language to beginner/intermediate programmers because stylistically and functionally, it is at times frustratingly different than most programming languages one might encounter.
 
 
 ***
