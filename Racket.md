@@ -151,7 +151,9 @@ Racket can be used for scripting, it looks like it lends itself quite well to th
 More information can be found [here](https://docs.racket-lang.org/guide/scripts.html).
 
 ##### Compilation
+Racket programs are compiled automatically and on the fly (just in time compilation). 
 
+This is above my current understanding of compilers, but more information can be found [here](https://docs.racket-lang.org/reference/compiler.html)
 
 
 ### Summary
