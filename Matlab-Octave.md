@@ -174,6 +174,18 @@ a = [1 2 3; 4 5 6; 7 8 9];
 %     7 8 9
 
 ```
+For example, if we wanted to graph a = [1 2 3 4] to a polynomial function of the form $x^{2}-4x+4$:
+```
+a = [1 2 3 4];
+p = [1 -4 4];
+
+plot(polyval(p,a));
+```
+Would display:
+
+![image](https://user-images.githubusercontent.com/97363687/229597975-523ae3fb-a420-4990-921b-eceac4e7c3af.png)
+
+
 
 ### Libraries
 Matlab has a large list of libraries (called Toolboxes) ranging from simple statistics to image processing and deep learning.
