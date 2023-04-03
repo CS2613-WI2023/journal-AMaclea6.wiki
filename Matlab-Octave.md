@@ -1,5 +1,3 @@
-Matlab/Octave
-
 ## **Syntax and Semantics**
 
 ### Functions
